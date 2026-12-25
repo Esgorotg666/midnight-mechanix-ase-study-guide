@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A1 Engine Repair Quiz — Midnight Mechanix</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <header>
+    <h1>A1 – Engine Repair</h1>
+    <p>Practice Quiz</p>
+  </header>
+  <main>
+    <div id="quiz"></div>
+    <p><a href="../index.html">← Back to Study Guide</a></p>
+  </main>
+  <script src="../js/quiz.js"></script>
+  <script>
+    const questions = [
+      { q: "A technician finds excessive valve guide wear. What is the most likely cause?", options: ["Insufficient oil pressure", "Incorrect valve spring pressure", "Excessive carbon buildup", "All of the above"], answer: 0 },
+      { q: "When measuring crankshaft end play, the preferred method is:", options: ["Dial indicator", "Feeler gauge", "Plastigauge", "Micrometer"], answer: 0 }
+    ];
+    renderQuiz(questions);
+  </script>
+</body>
+</html>
